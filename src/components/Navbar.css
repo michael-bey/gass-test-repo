@@ -1,0 +1,25 @@
+.navbar {
+  position: fixed;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 2rem);
+  max-width: 1200px;
+  z-index: 100;
+  padding: 0.75rem 0;
+}
+
+.navbar-content {
+  padding: 0 1.5rem;
+}
+
+.logo-icon {
+  color: var(--accent-secondary);
+  animation: glow 4s infinite;
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  color: var(--text-primary);
+}
