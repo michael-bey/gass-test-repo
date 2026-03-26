@@ -1,0 +1,22 @@
+  name: GASS Code Quality Score
+
+  on:
+    pull_request:
+      types: [opened, synchronize, reopened]
+
+  jobs:
+    score:
+      runs-on: ubuntu-latest
+      steps:
+        - uses: actions/checkout@v4
+          with:
+            fetch-depth: 0
+
+        - name: GASS - Github Activity Scoring System
+          uses: michael-bey/gass@18460ffb74818d7eeb276fb12055b39f3cee1314  # v1.1.1
+          with:
+            o2_email: ${{ secrets.O2_EMAIL }}
+            o2_password: ${{ secrets.O2_PASSWORD }}
+            o2_app_id: ${{ secrets.O2_APP_ID }}
+            o2_prop_list_id: ${{ secrets.O2_PROP_LIST_ID }}
+            openrouter_api_key: ${{ secrets.OPENROUTER_API_KEY }}
