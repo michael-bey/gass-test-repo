@@ -2,6 +2,7 @@ import './App.css'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import WorkflowSteps from './components/WorkflowSteps'
+import ScoringBreakdown from './components/ScoringBreakdown'
 import Footer from './components/Footer'
 
 function App() {
@@ -10,6 +11,7 @@ function App() {
       <Navbar />
       <Hero />
       <WorkflowSteps />
+      <ScoringBreakdown />
       <Footer />
     </div>
   )
