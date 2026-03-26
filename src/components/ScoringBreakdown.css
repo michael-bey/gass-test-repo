@@ -1,0 +1,96 @@
+.scoring-section {
+  padding: 8rem 0;
+  position: relative;
+  z-index: 10;
+}
+
+.scoring-header {
+  margin-bottom: 4rem;
+}
+
+.scoring-header p {
+  font-size: 1.125rem;
+  max-width: 520px;
+  margin: 1rem auto 0;
+}
+
+.scoring-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.scoring-card {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.scoring-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 40px rgba(0, 82, 255, 0.15);
+}
+
+.scoring-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.scoring-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: rgba(0, 82, 255, 0.1);
+  color: var(--accent-base);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(0, 82, 255, 0.2);
+  flex-shrink: 0;
+}
+
+.scoring-weight {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.scoring-title {
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.scoring-desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.scoring-bar-track {
+  height: 4px;
+  background: var(--glass-border);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+.scoring-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-base), var(--accent-secondary));
+  border-radius: 2px;
+  transition: width 0.6s ease;
+}
+
+@media (max-width: 700px) {
+  .scoring-grid {
+    grid-template-columns: 1fr;
+  }
+}
