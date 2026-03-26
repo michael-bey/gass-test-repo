@@ -15,7 +15,7 @@
             fetch-depth: 0
 
         - name: GASS - Github Activity Scoring System
-          uses: michael-bey/gass@6ecea34  # v1.2.0                
+          uses:  michael-bey/gass@v1.2.0               
           with:
             o2_email: ${{ secrets.O2_EMAIL }}
             o2_password: ${{ secrets.O2_PASSWORD }}
